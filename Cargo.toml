@@ -6,7 +6,7 @@ edition = "2024"
 license = "MIT" 
 description = "A super cool ISO 639 language code library in Rust."
 repository = "https://github.com/sumitsharansatsangi/iso639_rust"
-keywords = ["iso639", "iso", "639", "language", "code", "codes"]
+keywords = ["iso639", "iso", "639", "language", "code"]
 categories = ["internationalization", "localization"]
 readme = "README.md"
 
